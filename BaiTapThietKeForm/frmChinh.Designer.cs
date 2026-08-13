@@ -34,6 +34,7 @@
             this.tsmiBai1 = new System.Windows.Forms.ToolStripMenuItem();
             this.tsmiBai2 = new System.Windows.Forms.ToolStripMenuItem();
             this.tsmiBai3 = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiBai4 = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -52,7 +53,8 @@
             this.trươngGiaHyToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.tsmiBai1,
             this.tsmiBai2,
-            this.tsmiBai3});
+            this.tsmiBai3,
+            this.tsmiBai4});
             this.trươngGiaHyToolStripMenuItem.Name = "trươngGiaHyToolStripMenuItem";
             this.trươngGiaHyToolStripMenuItem.Size = new System.Drawing.Size(95, 20);
             this.trươngGiaHyToolStripMenuItem.Text = "Trương Gia Hy";
@@ -79,6 +81,15 @@
             this.tsmiBai3.Name = "tsmiBai3";
             this.tsmiBai3.Size = new System.Drawing.Size(180, 22);
             this.tsmiBai3.Text = "Bài 3";
+            this.tsmiBai3.Click += new System.EventHandler(this.tsmiBai3_Click);
+            // 
+            // tsmiBai4
+            // 
+            this.tsmiBai4.Image = ((System.Drawing.Image)(resources.GetObject("tsmiBai4.Image")));
+            this.tsmiBai4.Name = "tsmiBai4";
+            this.tsmiBai4.Size = new System.Drawing.Size(180, 22);
+            this.tsmiBai4.Text = "Bài 4";
+            this.tsmiBai4.Click += new System.EventHandler(this.tsmiBai4_Click);
             // 
             // frmChinh
             // 
@@ -103,6 +114,7 @@
         private System.Windows.Forms.ToolStripMenuItem tsmiBai1;
         private System.Windows.Forms.ToolStripMenuItem tsmiBai2;
         private System.Windows.Forms.ToolStripMenuItem tsmiBai3;
+        private System.Windows.Forms.ToolStripMenuItem tsmiBai4;
     }
 }
 
